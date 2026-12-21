@@ -54,7 +54,7 @@ export type CaseStudy = {
   meta: { label: string; value: string }[];
   /** "Concept and Objectives" text in the sidebar */
   overview: string;
-  /** Link for the "View interactive prototype" button, e.g. a Figma prototype or a page in public/prototypes. A live site goes in the project's `visitUrl`. */
+  /** Link for the "View interactive prototype" button, e.g. a Figma prototype. A live site goes in the project's `visitUrl`. */
   prototypeUrl?: string;
   /** Lead image of the case study, also used on the home page showcase */
   cover: string;

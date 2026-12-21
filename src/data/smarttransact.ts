@@ -26,14 +26,13 @@ export const smarttransact: Project = {
     ],
     overview:
       "SmartTransact lets people in Ghana hold digital cedis next to naira and dollars, pay bills, send money and swap between currencies. The first version had the right idea and a clean, two-colour look, but amounts were hard to compare and important buttons were hard to read. The objective was to keep that minimalism and give it the clarity, motion and polish people expect from an app that holds their money.",
-    prototypeUrl: "/prototypes/smarttransact/index.html",
     cover: img("smarttransact-hero"),
     coverFill: true,
     frameBg: "bg-[#4D0000]",
     sections: [
       {
         title: "See It in Motion",
-        body: "From opening an account to swapping naira, in under a minute. This is a recording of the working prototype, and you can use it yourself with the “View interactive prototype” button.",
+        body: "From opening an account to swapping naira, in under a minute. This is a recording of the working prototype, where every screen responds.",
         images: [
           {
             src: img("smarttransact-flow-poster"),
