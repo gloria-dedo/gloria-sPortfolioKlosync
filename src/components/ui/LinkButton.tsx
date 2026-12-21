@@ -35,14 +35,17 @@ export function LinkButton({
     </>
   );
 
-  if (href.startsWith("/") || href.startsWith("#")) {
+  // Prototypes are static pages in public/, outside the router, so they open like an external link
+  const isPrototype = href.startsWith("/prototypes/");
+
+  if (!isPrototype && (href.startsWith("/") || href.startsWith("#"))) {
     return (
       <Link href={href} className={classes}>
         {content}
       </Link>
     );
   }
-  const external = href.startsWith("http");
+  const external = isPrototype || href.startsWith("http");
   return (
     <a href={href} className={classes} {...(external && { target: "_blank", rel: "noopener noreferrer" })}>
       {content}

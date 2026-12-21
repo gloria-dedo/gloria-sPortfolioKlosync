@@ -21,7 +21,7 @@ src/
   hooks/               all stateful/behavioural logic (menu, carousel, tabs, accordion, quote rotator, ...)
   data/                static content (projects, expertise, about copy, site links)
   lib/                 pure helpers and the project loaders (getProjects, getProject, ...)
-public/                images, audio
+public/                images, audio, videos, interactive prototypes
 ```
 
 ## Loading states
