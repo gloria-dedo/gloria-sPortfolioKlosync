@@ -10,14 +10,14 @@ export const smarttransact: Project = {
   category: "UI/UX Design",
   date: "2026-12",
   description:
-    "SmartTransact is a mobile wallet that holds e-cedi, naira and dollars side by side. I redesigned the app from the ground up, kept its maroon and white simplicity, and built a working prototype where every screen responds and every transition carries you to the next step.",
+    "SmartTransact is a mobile wallet that holds e-cedi, naira and dollars side by side. People can send money, swap currencies, pay bills and control their cards from one place, and they always see the rate, the fee and the balance they will be left with before they agree.",
   cardImage: img("smarttransact-hero-card"),
   cardBg: "bg-[#D9242F]",
   cardHover: "hover:bg-[#D9242F]",
   cardFill: true,
   bannerImage: img("smarttransact-hero"),
   caseStudy: {
-    tagline: "One wallet for e-cedi, naira and dollars, redesigned so that sending money feels quick and never uncertain.",
+    tagline: "One wallet for e-cedi, naira and dollars, so people can send, swap and spend without juggling apps or guessing at fees.",
     meta: [
       { label: "Role", value: "Product Design & Prototyping" },
       { label: "Industry", value: "Fintech" },
@@ -25,31 +25,45 @@ export const smarttransact: Project = {
       { label: "Status", value: "Concept, sample data" },
     ],
     overview:
-      "SmartTransact lets people in Ghana hold digital cedis next to naira and dollars, pay bills, send money and swap between currencies. The first version had the right idea and a clean, two-colour look, but amounts were hard to compare and important buttons were hard to read. The objective was to keep that minimalism and give it the clarity, motion and polish people expect from an app that holds their money.",
+      "SmartTransact lets people in Ghana hold digital cedis next to naira and dollars, pay bills, send money and swap between currencies. The objective was a single wallet that makes everyday money simple: one balance that is easy to understand, transfers that take a few taps, and no cost that shows up after the fact.",
     cover: img("smarttransact-hero"),
     coverFill: true,
     frameBg: "bg-[#4D0000]",
     sections: [
       {
-        title: "See It in Motion",
-        body: "From opening an account to swapping naira, in under a minute. This is a recording of the working prototype, where every screen responds.",
+        title: "The Problem",
+        body: "Someone who earns in cedis, buys in dollars and has family or suppliers in Nigeria often needs a different app for each. That makes everyday money harder than it should be.",
+        highlights: [
+          { label: "Scattered money", text: "Balances sit in separate places and separate currencies, so it is hard to know how much you have in total." },
+          { label: "Unclear costs", text: "When a rate or a fee only appears at the end, you can't tell what a transfer or a swap will really cost." },
+          { label: "Costly mistakes", text: "A wrong number or a lost card can mean lost money, and there is often no quick way to check or to stop it." },
+        ],
+      },
+      {
+        title: "The Solution",
+        body: "SmartTransact puts e-cedi, naira and dollars in one wallet with one total. Sending, swapping, adding money, paying bills and managing cards all start from the same home screen, and every transfer and swap is spelled out before it is confirmed.",
         images: [
           {
             src: img("smarttransact-flow-poster"),
-            alt: "Recording of the SmartTransact prototype: sign up, switch currency, send money, manage cards, view spending and swap",
+            alt: "Recording of SmartTransact: sign up, switch currency, send money, manage cards, view spending and swap",
             video: "/videos/smarttransact-flow.mp4",
             fill: true,
           },
         ],
       },
       {
-        title: "From the First Version",
-        body: "In the original home screen the naira total stayed on display while Cedi was selected, and dark red labels sat on a maroon header. The redesign keeps the layout people already know: balance on top, actions below it, then bills and transactions. What changed is the order of importance, the contrast and the accuracy of every number.",
-        images: [{ src: img("smarttransact-before-after"), alt: "The original home screen beside the redesigned one", fill: true }],
+        title: "The Benefits",
+        body: "What people get from it, in numbers you can check in the app itself.",
+        highlights: [
+          { label: "3 in 1", text: "Three currencies in one wallet. One tap shows your whole balance in cedis, naira or dollars." },
+          { label: "3 taps", text: "Send, continue, confirm. Once the amount is typed, money is on its way to a saved contact." },
+          { label: "100% upfront", text: "Every transfer and every swap shows its fee before you confirm, and a swap shows its rate too." },
+          { label: "1 tap", text: "Freeze a card the moment something looks wrong, and unfreeze it just as fast." },
+        ],
       },
       {
         title: "One Total, Three Currencies",
-        body: "The balance is the largest thing on the screen, and one tap restates it in cedis, naira or dollars while the figure counts to its new value. Send is the only red button in the header, because it is the most common reason to open the app.",
+        body: "The balance is the largest thing on the screen, and one tap restates it in cedis, naira or dollars while the figure counts to its new value. Send is the only red button in the header, because sending is what the app is built around.",
         images: [{ src: img("smarttransact-home"), alt: "Home screen showing the total balance in naira, cedis and dollars", fill: true }],
       },
       {
@@ -59,7 +73,7 @@ export const smarttransact: Project = {
       },
       {
         title: "How the Motion Works",
-        body: "Nothing simply appears. Each surface on one screen becomes a surface on the next, so you always know where you came from and what your tap did.",
+        body: "Movement shows people what their tap did. Each surface on one screen becomes a surface on the next, so it is always clear where you came from.",
         highlights: [
           { label: "Grow", text: "The confirm button closes to a circle, scans your face, then opens out to become the success screen." },
           { label: "Carry", text: "The amount and the person travel from the keypad to the review and on to the receipt without leaving the screen." },
@@ -90,7 +104,7 @@ export const smarttransact: Project = {
         columns: [
           {
             title: "The Challenge",
-            body: "Several currencies, bills, cards and transfers add up to a lot of interface. The app had to stay as quiet as the original while making each amount, rate and fee impossible to misread.",
+            body: "Several currencies, bills, cards and transfers add up to a lot of interface. The app had to stay calm and minimal while making each amount, rate and fee impossible to misread.",
           },
           {
             title: "Design Strategy",
