@@ -1,4 +1,5 @@
 import { img } from "./images";
+import { smarttransact } from "./smarttransact";
 
 export type GalleryItem = {
   src: string;
@@ -100,6 +101,7 @@ export type Project = {
 
 
 export const projects: Project[] = [
+  smarttransact,
   {
     slug: "countercove",
     title: "Countercove",
